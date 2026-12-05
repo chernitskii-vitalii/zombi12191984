@@ -1,0 +1,135 @@
+
+@media (forced-colors: active) {
+  * {
+    forced-color-adjust: none;
+  }
+}
+.DINOZAVR{
+   background:linear-gradient(to right, green,black,blue);
+   color:white;
+   margin:0;
+   padding:10px;
+   
+   
+}
+.red:hover{
+    color:rgb(8, 89, 141);
+}
+
+
+.fotodinozavr,
+.fotoalozavr, 
+.fotodiplodocus{
+    float:left;
+    margin-right:10px;
+    width:250px;
+    height:250px;
+    margin-bottom:4px;
+    border-radius:10px;
+    border:4px solid gold;
+}
+    .fotodinozavr:hover{ 
+    box-shadow: 0 0 40px gold;
+}
+
+
+p{
+    text-indent:10px;
+}
+a{
+    color:white;
+    font-size:20px;
+    text-decoration:none; 
+    }
+    nav{
+        transform:translate(-14px,-20px);
+      }
+    a:hover {
+    color: blue;
+     font-size:30px;
+  }
+  
+    
+    
+    ol:hover{
+font-size:30px;
+    color: gold;
+
+}
+
+
+ul{
+    list-style:none;
+}
+
+
+.Alozavr{
+background-image: url(https://img.magnific.com/free-photo/beautiful-nature-aerial-view_23-2151912648.jpg?semt=ais_hybrid&w=740&q=80);
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+color:white;
+}
+.Alozavr h2:hover,
+.Alozavr p:hover,
+.Alozavr h1:hover {
+color: black;
+}
+ol:hover,
+h2:hover{
+  transform:translateX(25px);
+}
+.gold:hover{
+  color:gold;
+}
+
+.blec,.red{
+    text-align:center;
+}
+  .diplodocus {
+    background: linear-gradient(to top, blue,gold);
+    padding:10px;
+color: black;
+border:5px solid black;
+border-radius:15px;
+margin:5px;
+  }
+
+  h2:hover,
+  p:hover
+  
+  {
+    
+    font-size:20px;
+    
+  }
+  h1{
+    text-align:center;
+  }
+
+
+  
+  .dor {
+    transition: 1.5s;
+}
+
+.dor:hover {
+    transform: scale(1.1) rotate(2deg);
+    color:red;
+    
+}
+ 
+
+  
+  ul{
+     color:black;
+     transition:5s;
+  }
+ul:hover{
+  color:white;
+  
+}
+
+
+
+   
